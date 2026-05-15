@@ -1,0 +1,7 @@
+mainAI/.apikey
+mainAI/.apikey
+*.apikey
+__pycache__/
+__pycache__/
+.apiKey
+__pycache__/
